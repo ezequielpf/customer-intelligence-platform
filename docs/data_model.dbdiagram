@@ -1,0 +1,64 @@
+{
+  "version": "3.0.0",
+  "darkMode": true,
+  "gridEnabling": false,
+  "currentViewName": null,
+  "defaultView": {
+    "detailLevel": "All",
+    "relationshipMode": "All",
+    "tablePositions": [
+      {
+        "name": "order_reviews",
+        "schemaName": "public",
+        "x": 1153.065100771664,
+        "y": 55.43312883435584
+      },
+      {
+        "name": "orders",
+        "schemaName": "public",
+        "x": 567.6737688123083,
+        "y": 258
+      },
+      {
+        "name": "customers",
+        "schemaName": "public",
+        "x": -0.5584547546012004,
+        "y": 290
+      },
+      {
+        "name": "geolocation",
+        "schemaName": "public",
+        "x": 12,
+        "y": 12
+      },
+      {
+        "name": "sellers",
+        "schemaName": "public",
+        "x": -6.4490797546012,
+        "y": 853.5214723926379
+      },
+      {
+        "name": "order_items",
+        "schemaName": "public",
+        "x": 629.9019105876148,
+        "y": 757.5214723926379
+      },
+      {
+        "name": "products",
+        "schemaName": "public",
+        "x": -6.4490797546012,
+        "y": 513.9288343558281
+      },
+      {
+        "name": "order_payments",
+        "schemaName": "public",
+        "x": 1155.70068359375,
+        "y": 370.61104294478525
+      }
+    ],
+    "tableGroupCollapseStates": [],
+    "stickyNoteLayouts": [],
+    "referencePaths": []
+  },
+  "views": {}
+}
